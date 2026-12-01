@@ -17,7 +17,9 @@
       "category": "Brand film",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 1920,
+      "height": 1080
     },
     {
       "id": "youtube-b3K3QsDfObM",
@@ -26,61 +28,69 @@
       "category": "Brand film",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 1280,
+      "height": 720
     },
     {
       "id": "original-aYehiCwxwOQ",
-      "title": "Script 6",
+      "title": "Selected edit · 01",
       "url": "https://www.youtube.com/watch?v=aYehiCwxwOQ",
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "sourceTitle": "Script 6"
     },
     {
       "id": "youtube-aQpAghD68GM",
-      "title": "RootRevive v10",
+      "title": "RootRevive",
       "url": "https://www.youtube.com/watch?v=aQpAghD68GM",
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "sourceTitle": "RootRevive v10"
     },
     {
       "id": "youtube-6GFAVl-Kirs",
-      "title": "Pollen3",
+      "title": "Pollen · Edit 03",
       "url": "https://www.youtube.com/watch?v=6GFAVl-Kirs",
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "sourceTitle": "Pollen3"
     },
     {
       "id": "youtube-mccq7phrbwU",
-      "title": "Pollen2",
+      "title": "Pollen · Edit 02",
       "url": "https://www.youtube.com/watch?v=mccq7phrbwU",
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "sourceTitle": "Pollen2"
     },
     {
       "id": "original-Oo2kRs7n3_M",
-      "title": "Script 1",
+      "title": "Selected edit · 02",
       "url": "https://www.youtube.com/watch?v=Oo2kRs7n3_M",
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "sourceTitle": "Script 1"
     },
     {
       "id": "original--1wZ7iGVg1o",
-      "title": "Script 3",
+      "title": "Selected edit · 03",
       "url": "https://www.youtube.com/watch?v=-1wZ7iGVg1o",
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "sourceTitle": "Script 3"
     },
     {
       "id": "youtube-B7Q9BmaH-aE",
@@ -102,30 +112,33 @@
     },
     {
       "id": "youtube-21EOAejkMds",
-      "title": "v12 final",
+      "title": "Selected edit · 04",
       "url": "https://www.youtube.com/watch?v=21EOAejkMds",
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "sourceTitle": "v12 final"
     },
     {
       "id": "original-CZD6siYskG8",
-      "title": "Script 8",
+      "title": "Selected edit · 05",
       "url": "https://www.youtube.com/watch?v=CZD6siYskG8",
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "sourceTitle": "Script 8"
     },
     {
       "id": "original-P5iOKc4pTFA",
-      "title": "Script 7",
+      "title": "Selected edit · 06",
       "url": "https://www.youtube.com/watch?v=P5iOKc4pTFA",
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "sourceTitle": "Script 7"
     },
     {
       "id": "original-i-x7-N_MW9s",
@@ -138,12 +151,13 @@
     },
     {
       "id": "youtube-o5bK95bo_N8",
-      "title": "DAY 2",
+      "title": "Day 2",
       "url": "https://www.youtube.com/watch?v=o5bK95bo_N8",
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "sourceTitle": "DAY 2"
     },
     {
       "id": "original-OrhVP-ThYNo",
@@ -156,12 +170,13 @@
     },
     {
       "id": "original-MOB8M2K9zas",
-      "title": "Video 1",
+      "title": "Selected edit · 07",
       "url": "https://www.youtube.com/watch?v=MOB8M2K9zas",
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "sourceTitle": "Video 1"
     },
     {
       "id": "original-B3Lsvve4qXU",
@@ -183,12 +198,13 @@
     },
     {
       "id": "original-yJLmMS_E3c4",
-      "title": "Video 4",
+      "title": "Selected edit · 08",
       "url": "https://www.youtube.com/watch?v=yJLmMS_E3c4",
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "sourceTitle": "Video 4"
     },
     {
       "id": "original-fDdBWEGa5Fc",
@@ -255,4 +271,3 @@
     }
   ]
 }
-
