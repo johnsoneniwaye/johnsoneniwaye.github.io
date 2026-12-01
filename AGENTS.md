@@ -8,3 +8,8 @@ All new user text must be inserted as DOM text, not unescaped HTML. Validate You
 
 Run JS syntax checks and validate JSON. For UI edits, check navigation, filtering, load more, video dialog, keyboard access, and mobile layout as available. Use no paid services without authorization. Only publish content intended for public viewing. Never include private drafts, tokens, cookies, auth bindings or credentials. The original server-backed source remains in the separate private `jason-portfolio` repository and must not be made public.
 
+
+## Video category rule
+
+For every future addition, verify the video's encoded frame dimensions (not the thumbnail or oEmbed preview size). Landscape videos (width greater than height) belong to `Brand film`. Keep portrait videos in `Video editing` until the owner requests a different editorial selection. The owner explicitly wants `RootRevive v10` (`aQpAghD68GM`) in `Video editing`. Preserve all current projects and ordering when sorting categories. If orientation cannot be verified, leave its category unchanged and report the uncertainty; never guess. Current verified Brand films: `Ayomie · Plantain chips` (`MLUusH5P88U`, 1920×1080) and `SwooshClash` (`b3K3QsDfObM`, 1280×720). Pollen3 (`6GFAVl-Kirs`) still needs dimension verification; its category remains unchanged.
+
