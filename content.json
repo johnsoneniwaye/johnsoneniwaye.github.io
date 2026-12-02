@@ -3,7 +3,7 @@
     "name": "Johnson",
     "headline1": "Stories worth",
     "headline2": "staying for.",
-    "intro": "I’m Johnson. I turn ideas and footage into videos with clear stories, thoughtful pacing, and visuals that feel real.",
+    "intro": "I edit direct-response ads, UGC-style videos, and brand films with clear storytelling and thoughtful pacing.",
     "contactHeadline1": "Let’s make",
     "contactHeadline2": "something move.",
     "email": "Johnsoneniwaye@gmail.com",
@@ -40,7 +40,9 @@
       "role": "Video editing",
       "description": "",
       "visible": true,
-      "sourceTitle": "Script 6"
+      "sourceTitle": "Script 6",
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "youtube-aQpAghD68GM",
@@ -50,7 +52,9 @@
       "role": "Video editing",
       "description": "",
       "visible": true,
-      "sourceTitle": "RootRevive v10"
+      "sourceTitle": "RootRevive v10",
+      "width": 1080,
+      "height": 1920
     },
     {
       "id": "youtube-6GFAVl-Kirs",
@@ -60,7 +64,9 @@
       "role": "Video editing",
       "description": "",
       "visible": true,
-      "sourceTitle": "Pollen3"
+      "sourceTitle": "Pollen3",
+      "width": 1080,
+      "height": 1920
     },
     {
       "id": "youtube-mccq7phrbwU",
@@ -70,7 +76,9 @@
       "role": "Video editing",
       "description": "",
       "visible": true,
-      "sourceTitle": "Pollen2"
+      "sourceTitle": "Pollen2",
+      "width": 1080,
+      "height": 1920
     },
     {
       "id": "original-Oo2kRs7n3_M",
@@ -80,7 +88,9 @@
       "role": "Video editing",
       "description": "",
       "visible": true,
-      "sourceTitle": "Script 1"
+      "sourceTitle": "Script 1",
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "original--1wZ7iGVg1o",
@@ -90,7 +100,9 @@
       "role": "Video editing",
       "description": "",
       "visible": true,
-      "sourceTitle": "Script 3"
+      "sourceTitle": "Script 3",
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "youtube-B7Q9BmaH-aE",
@@ -99,7 +111,9 @@
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 2160,
+      "height": 3840
     },
     {
       "id": "original-BBHgZM79yXE",
@@ -108,7 +122,9 @@
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "youtube-21EOAejkMds",
@@ -118,7 +134,9 @@
       "role": "Video editing",
       "description": "",
       "visible": true,
-      "sourceTitle": "v12 final"
+      "sourceTitle": "v12 final",
+      "width": 1080,
+      "height": 1920
     },
     {
       "id": "original-CZD6siYskG8",
@@ -128,7 +146,9 @@
       "role": "Video editing",
       "description": "",
       "visible": true,
-      "sourceTitle": "Script 8"
+      "sourceTitle": "Script 8",
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "original-P5iOKc4pTFA",
@@ -138,7 +158,9 @@
       "role": "Video editing",
       "description": "",
       "visible": true,
-      "sourceTitle": "Script 7"
+      "sourceTitle": "Script 7",
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "original-i-x7-N_MW9s",
@@ -147,7 +169,9 @@
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "youtube-o5bK95bo_N8",
@@ -157,7 +181,9 @@
       "role": "Video editing",
       "description": "",
       "visible": true,
-      "sourceTitle": "DAY 2"
+      "sourceTitle": "DAY 2",
+      "width": 1080,
+      "height": 1920
     },
     {
       "id": "original-OrhVP-ThYNo",
@@ -166,7 +192,9 @@
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "original-MOB8M2K9zas",
@@ -176,7 +204,9 @@
       "role": "Video editing",
       "description": "",
       "visible": true,
-      "sourceTitle": "Video 1"
+      "sourceTitle": "Video 1",
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "original-B3Lsvve4qXU",
@@ -185,7 +215,9 @@
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "youtube-uMh04niO9zA",
@@ -194,7 +226,9 @@
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 1080,
+      "height": 1920
     },
     {
       "id": "original-yJLmMS_E3c4",
@@ -204,7 +238,9 @@
       "role": "Video editing",
       "description": "",
       "visible": true,
-      "sourceTitle": "Video 4"
+      "sourceTitle": "Video 4",
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "original-fDdBWEGa5Fc",
@@ -213,7 +249,9 @@
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "original-S-i00etb778",
@@ -222,7 +260,9 @@
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "original-T1Ac1K_2ihQ",
@@ -231,7 +271,9 @@
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 1080,
+      "height": 1920
     },
     {
       "id": "original-ixY7JL5SuFo",
@@ -240,7 +282,9 @@
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "original-isJs5nKMVP4",
@@ -249,7 +293,9 @@
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 720,
+      "height": 1280
     },
     {
       "id": "original-Ysr0RgW5wDM",
@@ -258,7 +304,9 @@
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 576,
+      "height": 1024
     },
     {
       "id": "original-RgvsbhldrZc",
@@ -267,7 +315,9 @@
       "category": "Video editing",
       "role": "Video editing",
       "description": "",
-      "visible": true
+      "visible": true,
+      "width": 720,
+      "height": 1280
     }
   ]
 }
