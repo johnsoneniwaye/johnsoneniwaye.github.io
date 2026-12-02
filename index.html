@@ -8,9 +8,9 @@
  <meta name="description" content="AI video ads that stop the scroll and drive results. Explore video editing, UGC-style ads and brand films.">
  <link rel="preload" href="/sans.woff2" as="font" type="font/woff2" crossorigin>
  <link rel="preload" href="/sans-bold.woff2" as="font" type="font/woff2" crossorigin>
- <link rel="stylesheet" href="/styles.css?v=signature-j-1">
+ <link rel="stylesheet" href="/styles.css?v=globe-j-2">
  <script>
- (()=>{try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('portfolio-signature-seen')){document.documentElement.classList.add('intro-pending');setTimeout(()=>document.documentElement.classList.remove('intro-pending'),2600);}}catch{}})();
+ (()=>{try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('intro-pending');setTimeout(()=>document.documentElement.classList.remove('intro-pending'),2600);}}catch{}})();
  </script>
 </head>
 <body>
@@ -28,14 +28,12 @@
  <section id="home" class="hero wrap" aria-labelledby="hero-title">
   <div class="hero-copy"><h1 id="hero-title"><span>AI Video Ads</span><span>That Stop the Scroll &amp;</span><span>Drive Results</span></h1><p class="hero-intro">Anyone can generate a pretty video. Few can make it sell. That’s where I come in, with visuals built to convert on Meta and TikTok.</p><div class="hero-actions"><a class="button button-primary" href="#work">Explore the work</a><a class="button button-glass" href="https://wa.me/2348163060896" target="_blank" rel="noopener noreferrer">Start a project</a></div></div>
   <div class="edit-stage" id="edit-stage">
-   <div class="stage-scene" id="stage-scene" role="group" tabindex="0" aria-label="Interactive film preview" aria-describedby="stage-instructions">
-    <div class="film-rig" id="film-rig">
-     <div class="film-panel film-back" aria-hidden="true"><img src="https://i.ytimg.com/vi/aYehiCwxwOQ/hqdefault.jpg" alt="" width="480" height="360"></div>
-     <div class="film-panel film-mid" aria-hidden="true"><img src="https://i.ytimg.com/vi/BBHgZM79yXE/hqdefault.jpg" alt="" width="480" height="360"></div>
-     <div class="film-panel film-front"><button class="stage-play" id="stage-play" aria-label="Play Ayomie · Plantain chips" disabled><img id="stage-image" src="https://i.ytimg.com/vi/MLUusH5P88U/hqdefault.jpg" alt="Ayomie · Plantain chips" width="480" height="360" fetchpriority="high"><span class="stage-play-icon" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M4 2 14 8 4 14Z"/></svg></span></button><div class="panel-foot"><span>Ayomie · Plantain chips</span><span>16:9</span></div></div>
-    </div>
+   <div class="stage-scene" id="stage-scene" role="group" tabindex="0" aria-label="Spinning video globe" aria-describedby="stage-instructions">
+    <div class="globe-sphere" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div id="globe-projects" class="globe-projects"></div>
    </div>
-   <p class="stage-hint" aria-hidden="true">Drag to explore</p><p id="stage-instructions" class="sr-only">Drag horizontally, or use the left and right arrow keys to rotate the film preview. Press Home to reset. Select the play button to watch the featured film.</p>
+   <div class="globe-controls"><p class="stage-hint" id="globe-status">Loading the video globe…</p><button id="globe-motion" class="globe-motion" type="button" disabled aria-pressed="false">Pause spin</button></div>
+   <p id="stage-instructions" class="sr-only">Drag left or right to spin the globe, or up and down to tilt it. Use the arrow keys to rotate and Home to reset. Tab to a video and press Enter to watch. Use Pause spin to stop automatic rotation. All videos are also available in the Work gallery.</p>
   </div>
  </section>
  <section id="work" class="work section wrap" aria-labelledby="work-title">
@@ -52,6 +50,6 @@
  <footer class="footer wrap"><p>© <span id="year">2026</span> Johnson</p></footer>
  <dialog id="video-dialog" class="video-dialog" aria-labelledby="video-title"><div class="dialog-top"><h2 id="video-title">Project</h2><button id="close-video" class="close-video" type="button" aria-label="Close video">×</button></div><div id="video-container" class="video-container"></div><p id="video-description" class="video-description"></p></dialog>
  </div>
- <script src="/app.js?v=signature-j-1" defer></script>
+ <script src="/app.js?v=globe-j-2" defer></script>
 </body>
 </html>
