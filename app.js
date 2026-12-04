@@ -95,13 +95,6 @@
   finally{clearTimeout(timeout);grid.removeAttribute('aria-busy');}
  }
  retry.addEventListener('click',loadPortfolio);
- // Replay the signature on each navigation; the independent head timer reveals
- // the page by 2.6s even when content, fonts, or this script fail.
- function finishIntro(){document.documentElement.classList.remove('intro-pending');}
- const introStarted=performance.now();
- document.getElementById('skip-intro').addEventListener('click',finishIntro);
- document.addEventListener('keydown',()=>{if(document.documentElement.classList.contains('intro-pending'))finishIntro();},true);
- reduced.addEventListener('change',()=>{if(reduced.matches)finishIntro();});
- const ready=loadPortfolio();
- Promise.allSettled([ready,document.fonts?.ready||Promise.resolve()]).then(()=>setTimeout(finishIntro,Math.max(0,2200-(performance.now()-introStarted))));
+ // Intro playback is independent of gallery, font and module loading.
+ loadPortfolio();
 })();

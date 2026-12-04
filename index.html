@@ -8,10 +8,7 @@
  <meta name="description" content="AI video ads that stop the scroll and drive results. Explore video editing, UGC-style ads and brand films.">
  <link rel="preload" href="/sans.woff2" as="font" type="font/woff2" crossorigin>
  <link rel="preload" href="/sans-bold.woff2" as="font" type="font/woff2" crossorigin>
- <link rel="stylesheet" href="/styles.css?v=sphere-studio-4">
- <script>
- (()=>{try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('intro-pending');setTimeout(()=>document.documentElement.classList.remove('intro-pending'),2600);}}catch{}})();
- </script>
+ <link rel="stylesheet" href="/styles.css?v=intro-replay-1">
 </head>
 <body>
  <div class="signature-intro" aria-label="Opening portfolio">
@@ -29,8 +26,35 @@
    </defs>
    <path class="signature-mark" d="M 228.0 15.5 Q 278.5 0.0 288.0 0.0 Q 297.5 0.0 301.5 1.5 Q 305.5 3.0 309.2 7.2 Q 313.0 11.5 315.0 16.5 Q 317.0 21.5 317.0 34.0 Q 317.0 46.5 311.0 95.5 Q 305.0 144.5 306.2 148.8 Q 307.5 153.0 403.0 123.0 Q 498.5 93.0 504.0 91.5 Q 509.5 90.0 511.5 90.0 Q 513.5 90.0 513.8 91.2 Q 514.0 92.5 506.8 103.8 Q 499.5 115.0 496.0 116.5 Q 492.5 118.0 491.0 117.5 Q 489.5 117.0 481.5 121.5 Q 473.5 126.0 442.0 138.0 Q 410.5 150.0 389.5 159.5 Q 368.5 169.0 366.0 169.0 Q 363.5 169.0 353.0 174.5 Q 342.5 180.0 269.0 210.5 Q 195.5 241.0 153.5 261.0 Q 111.5 281.0 104.0 286.0 Q 96.5 291.0 91.8 295.8 Q 87.0 300.5 83.0 308.0 Q 79.0 315.5 79.0 323.0 Q 79.0 330.5 81.5 337.5 Q 84.0 344.5 89.0 352.0 Q 94.0 359.5 104.8 370.2 Q 115.5 381.0 127.5 390.5 Q 139.5 400.0 166.0 415.5 Q 192.5 431.0 195.0 432.0 Q 197.5 433.0 203.5 432.0 Q 209.5 431.0 214.8 424.2 Q 220.0 417.5 223.0 408.0 Q 226.0 398.5 235.5 316.0 Q 245.0 233.5 268.8 222.8 Q 292.5 212.0 294.2 212.8 Q 296.0 213.5 287.5 321.5 Q 279.0 429.5 277.0 443.0 Q 275.0 456.5 269.5 468.0 Q 264.0 479.5 256.2 487.2 Q 248.5 495.0 239.5 499.0 Q 230.5 503.0 216.0 503.5 Q 201.5 504.0 184.5 498.0 Q 167.5 492.0 146.5 480.0 Q 125.5 468.0 100.0 448.5 Q 74.5 429.0 64.2 419.2 Q 54.0 409.5 40.5 394.0 Q 27.0 378.5 17.0 362.0 Q 7.0 345.5 3.5 335.5 Q 0.0 325.5 0.0 309.0 Q 0.0 292.5 2.5 286.0 Q 5.0 279.5 12.0 270.0 Q 19.0 260.5 36.2 249.2 Q 53.5 238.0 108.5 219.0 Q 163.5 200.0 166.0 200.0 Q 168.5 200.0 183.0 194.5 Q 197.5 189.0 200.5 189.0 Q 203.5 189.0 228.2 179.8 Q 253.0 170.5 259.0 127.5 Q 265.0 84.5 264.5 70.0 Q 264.0 55.5 260.8 52.8 Q 257.5 50.0 220.5 50.5 Q 183.5 51.0 178.0 52.0 Q 172.5 53.0 169.0 53.0 Q 165.5 53.0 164.8 51.8 Q 164.0 50.5 166.5 45.5 Q 169.0 40.5 173.2 35.8 Q 177.5 31.0 228.0 15.5 Z" fill="url(#signature-ink)" mask="url(#signature-liquid-mask)"/>
   </svg>
-  <button class="skip-intro" id="skip-intro" type="button">Skip intro</button>
  </div>
+ <script>
+ // The SVG exists before playback starts; no media or app dependency.
+ (()=>{
+  const root=document.documentElement,motion=matchMedia('(prefers-reduced-motion: reduce)');
+  let deadline=0,completion=0,firstFrame=0,secondFrame=0,generation=0;
+  function finish(){
+   generation++;clearTimeout(deadline);clearTimeout(completion);
+   cancelAnimationFrame(firstFrame);cancelAnimationFrame(secondFrame);
+   root.classList.remove('intro-pending','intro-playing');
+  }
+  function replay(){
+   finish();if(motion.matches)return;
+   const run=generation;root.classList.add('intro-pending');
+   deadline=setTimeout(finish,2600);
+   firstFrame=requestAnimationFrame(()=>{
+    secondFrame=requestAnimationFrame(()=>{
+     if(run!==generation)return;
+     root.classList.add('intro-playing');completion=setTimeout(finish,2200);
+    });
+   });
+  }
+  addEventListener('pageshow',event=>{if(event.persisted)replay();});
+  addEventListener('pagehide',finish);
+  document.addEventListener('keydown',event=>{if(!event.ctrlKey&&!event.metaKey&&!event.altKey)finish();},true);
+  motion.addEventListener('change',()=>{if(motion.matches)finish();});
+  replay();
+ })();
+ </script>
  <div class="portfolio-root">
  <a class="skip-link" href="#main">Skip to content</a>
  <header class="header wrap"><nav class="minimal-nav" aria-label="Main navigation"><a href="#home" aria-current="location">Home</a><a href="#work">Work</a><a href="#contact">Contact</a></nav></header>
@@ -59,6 +83,6 @@
  <footer class="footer wrap"><p>© <span id="year">2026</span> Johnson</p></footer>
  <dialog id="video-dialog" class="video-dialog" aria-labelledby="video-title"><div class="dialog-top"><h2 id="video-title">Project</h2><button id="close-video" class="close-video" type="button" aria-label="Close video">×</button></div><div id="video-container" class="video-container"></div><p id="video-description" class="video-description"></p></dialog>
  </div>
- <script src="/app.js?v=sphere-studio-4" defer></script>
+ <script src="/app.js?v=intro-replay-1" defer></script>
 </body>
 </html>
